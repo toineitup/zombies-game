@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>TEST</title></head>
+<body style="margin:0;background:#000;color:#fff;font-family:monospace;">
+<div style="position:fixed;top:20px;left:20px;background:#0a0;color:#fff;padding:16px 24px;font:bold 20px monospace;border:3px solid #fff;">
+  IF YOU SEE THIS GREEN BOX, BROWSER IS WORKING.
+</div>
+<div style="position:fixed;top:120px;left:20px;font-size:18px;">
+  <p>Page loaded at: <span id="t"></span></p>
+  <button id="b" style="padding:18px 40px;font-size:24px;background:#400;color:#fff;border:2px solid #f44;cursor:pointer;">CLICK ME</button>
+  <p id="r" style="color:#0f0;font-size:24px;"></p>
+</div>
+<script>
+document.getElementById('t').textContent = new Date().toString();
+document.getElementById('b').onclick = function() {
+  document.getElementById('r').textContent = '✓ JS WORKS — clicked at ' + new Date().toLocaleTimeString();
+};
+</script>
+</body></html>
